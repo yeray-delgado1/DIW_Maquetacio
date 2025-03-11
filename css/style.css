@@ -16,6 +16,7 @@ p {
 
 
 nav {
+	position: sticky;
 	background-color: black;
 	display: flex;
 	justify-content: flex-end;
@@ -36,17 +37,59 @@ nav a:hover {
 
 .portada { 
 	width: 100%;
-	margin: auto;
-	height: 500px;
+	position: relative;
+	text-align: center;
 }
 
-.background-image{
+.portada img{
+	height: 450px;
 	width: 100%;
-	height: 500px;
+	object-fit: cover; 
 }
 
-.background-image img {
-	width: 100%;
-	height: 100%;
-	overflow: hidden;
+.text {
+	position: absolute;
+	left: 40px;
+	top: 33%;
+	background-color: white;
+	padding: 10px;
+}
+
+.sobre-nosaltres {
+	margin: 5% 10% 0 10%;
+}
+
+.first-img {
+	display: flex;
+}
+.first-img img {
+	height: 300px;
+	width: 300px;
+	margin-right: 40px;
+	border-radius: 10px;	
+}
+
+.first-img p {
+	text-align: justify;
+}
+.text-sobrenosaltres {
+	background-color: white;
+	border: 1px solid black;
+	padding: 1%;
+}
+
+.second-img {
+	margin-top: 80px;
+	display: flex;	
+}
+
+.second-img img {
+	height: 300px;
+	width: 300px;
+	margin-left: 40px;
+	border-radius: 10px;	
+}
+
+.second-img p {
+	text-align: justify;
 }
