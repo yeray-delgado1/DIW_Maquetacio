@@ -1,3 +1,4 @@
+/* Estil general */
 body {
 	font-family: Arial, Helvetica, sans-serif;
 	margin: 0;
@@ -15,6 +16,7 @@ p {
 }
 
 
+/* Estil de la barra de navegació */
 nav {
 	position: sticky;
 	background-color: black;
@@ -35,6 +37,7 @@ nav a:hover {
 	text-decoration: underline;
 }
 
+/* Estil de la portada */
 .portada { 
 	width: 100%;
 	position: relative;
@@ -55,10 +58,12 @@ nav a:hover {
 	padding: 10px;
 }
 
+/* Estil de la secció "sobre-nosaltres" */
 .sobre-nosaltres {
 	margin: 5% 10% 0 10%;
 }
 
+/* Primera línia */
 .first-img {
 	display: flex;
 }
@@ -78,6 +83,7 @@ nav a:hover {
 	padding: 1%;
 }
 
+/* Segona línia */
 .second-img {
 	margin-top: 80px;
 	display: flex;	
@@ -92,4 +98,95 @@ nav a:hover {
 
 .second-img p {
 	text-align: justify;
+}
+
+/* Estil de la carta */
+
+
+
+
+
+/* Estil de la galeria */
+.galeria {
+	margin: 5% 10% 0 10%;
+}
+
+/* Maquetació amb flex */
+.galeria-img {
+	height: 600px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 30px;
+}
+
+.galeria-img div {
+	width: 23.5%;
+	height: 300px;
+	float: left;
+}
+
+.galeria-img img {
+	width: 100%;
+	height: 100%;
+}
+
+@media only screen and (max-width: 1700px) {
+	.galeria-img div {
+		width: 30%;
+	}
+}
+  
+@media only screen and (max-width: 1300px) {
+	.galeria-img div {
+		width: 45%;
+	}
+}
+
+@media only screen and (max-width: 800px) {
+	.galeria-img div {
+		width: 80%;
+	}
+}
+
+/* Disseny i estilatge de les imatges */
+.galeria-img img {
+	border: 1px solid #bbbbbb;
+	padding: 7px;
+	border-radius: 5px;
+}
+
+.galeria-img img:hover {
+	border: 1px solid #bbbbbb;
+	padding: 7px;
+	border-radius: 5px;
+	box-shadow: 0 0 10px #67c7ff;
+	filter: brightness(75%)
+}
+
+.galeria-img div:nth-child(1) {
+	filter: brightness(60%);
+}
+.galeria-img div:nth-child(4) {
+	filter: brightness(60%);
+}
+.galeria-img div:nth-child(5) {
+	filter: brightness(60%);
+}
+.galeria-img div:nth-child(8) {
+	filter: brightness(60%);
+}
+
+
+/* Estil del botó de reservar */	
+.button-reservar {
+	position: fixed;
+	border: none;
+	bottom: 50px;
+	right: 50px;
+	background-color: rgb(1, 1, 65);
+	color: white;
+	border-radius: 10px;
+	padding: 10px 20px 10px 20px;
+	text-decoration: none;
 }
