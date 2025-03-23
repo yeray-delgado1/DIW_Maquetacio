@@ -45,46 +45,43 @@
         </section>
 
         <section class="carta" id="carta">
-            <div class="titol">Carta</div>
-            <div class="menu-header">Menú</div>
-            
-            <div class="menu-seccio">
-                <div class="menu-nom">Menú 1</div>
-                <div class="menu-contingut">
-                    <strong>Contingut</strong>
+            <h1>Carta</h1>
+            <h1 id="menu-principal-text">Menú</h1>            
+            <div class="menu1">
+                <h1 id="menu1-text">Menú 1</h1>
+                <div class="menu1contingut">
+                    <h1>Contingut</h1>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                     <div class="images">
                         <div class="image-container">
-                            <img src="pasta.jpg" alt="Pasta">
-                            <div class="image-text">pasta</div>
+                            <img src="imatges/pasta.jpg" alt="Pasta">
+                            <div class="image-text">Pasta</div>
                         </div>
                         <div class="image-container">
-                            <img src="entrants.jpg" alt="Entrants">
-                            <div class="image-text">entrants</div>
+                            <img src="imatges/entrants.jpg" alt="Entrants">
+                            <div class="image-text">Entrants</div>
                         </div>
                     </div>
                 </div>
             </div>
-            
-            <div class="menu-section">
-                <div class="menu-name">Menú 2</div>
-                <div class="menu-content">
-                    <strong>Contingut</strong>
+            <div class="menu2">
+                <h1 id="menu2-text">Menú 2</h1>
+                <div class="menu2contingut">
+                    <h1>Contingut</h1>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                     <div class="images">
                         <div class="image-container">
-                            <img src="amanida.jpg" alt="Amanida">
-                            <div class="image-text">amanida</div>
+                            <img src="imatges/amanida.jpg" alt="Amanida">
+                            <div class="image-text">Amanida</div>
                         </div>
                         <div class="image-container">
-                            <img src="peix.jpg" alt="Peix">
-                            <div class="image-text">peix</div>
+                            <img src="imatges/peix.jpg" alt="Peix">
+                            <div class="image-text">Peix</div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-
 
         <section class="galeria" id="galeria">
             <h1>Galeria d'imatges</h1>
@@ -98,11 +95,40 @@
                 <div class="gal-img"><img src="imatges/cocktail-wooden-table-restaurant.jpg" alt=""></div> 
                 <div class="gal-img"><img src="imatges/cocktail-wooden-table-restaurant.jpg" alt=""></div> 
             </section>
-
         </section>
 
-        <a class="button-reservar" href="">Reservar</a>
+        <section class="reserva" id="reserva">
+            <h1>Reserva</h1>
+            <form class="formulari-reserva">
+                <div class="grup-formulari">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div class="grup-formulari">
+                    <label for="persones">Número de persones</label>
+                    <input type="number" id="persones" name="persones" required>
+                </div>
+                <div class="grup-formulari">
+                    <label for="data">Data</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+                <div class="grup-formulari">
+                    <label for="hora">Hora</label>
+                    <input type="time" id="hora" name="hora" required>
+                </div>
+                <div class="grup-formulari">
+                    <label for="descripcio">Descripció</label>
+                    <textarea id="descripcio" name="descripcio" rows="4" required></textarea>
+                </div>
+                <div><button type="submit">Reservar</button></div>
+            </form>
+        </section>
+
+
+        <a class="button-reservar" href="#reserva">Reservar</a>
+
     </main>
+    
     <footer class="footer">
         <div class="left">
             <i class="material-icons">email</i> exemple@exemple.com

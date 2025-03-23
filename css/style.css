@@ -101,9 +101,85 @@ nav a:hover {
 }
 
 /* Estil de la carta */
+.carta {
+	margin: 5% 10% 0 10%;
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 20px;
+	padding: 20px;
+}
 
+#menu-principal-text {
+	border: solid 1px black;
+	padding: 15px;
+	border-radius: 10px;
+	text-align: center;
+}
 
+#menu1-text {
+	border: solid 1px black;
+}
 
+#menu2-text {
+	border: solid 1px black;
+}
+
+.menu {
+	border: 1px solid #ccc;
+	padding: 20px;
+	border-radius: 10px;
+}
+
+.menu h1 {
+	margin-top: 0;
+}
+
+.menu1, .menu2 {
+display: grid;
+grid-template-columns: 140px 1fr;
+gap: 20px; 
+align-items: start; 
+}
+
+#menu1-text, #menu2-text {
+margin: auto;
+margin-top: 20px;
+padding: 100% 10px 100% 10px;
+border: 2px solid #ccc; 
+font-size: 25px;
+text-align: center; 
+}
+
+.images {
+    display: flex;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.image-container {
+    position: relative;
+    width: 49%;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+    display: block;
+}
+
+.image-container .image-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 16px;
+}
 
 
 /* Estil de la galeria */
@@ -113,7 +189,7 @@ nav a:hover {
 
 /* Maquetació amb flex */
 .galeria-img {
-	height: 600px;
+	min-height: 600px;
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
@@ -177,6 +253,55 @@ nav a:hover {
 	filter: brightness(60%);
 }
 
+/* Estil formulari reserva */
+.reserva {
+    background-color: #fff;
+	margin: 5% 10% 0 10%;
+    padding: 10px;
+}
+
+.formulari-reserva {
+	display: grid;
+	grid-template-columns: auto auto;
+	gap: 50px;
+    margin-bottom: 10px;
+}
+
+.formulari-reserva div:nth-child(5) {
+	grid-column: 1 / span 2;
+}
+
+.formulari-reserva div:nth-child(6) {
+	grid-column: 1 / span 2;
+}
+
+.grup-formulari {
+	margin-bottom: 10px;
+}
+
+.formulari-reserva label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulari-reserva input,
+.formulari-reserva textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.formulari-reserva button {
+	border: 1px solid #bbbbbb;
+	padding: 15px;
+	margin: 0 auto;
+	margin: 0 0 0 96%;
+	background-color: white;
+
+}
 
 /* Estil del botó de reservar */	
 .button-reservar {
