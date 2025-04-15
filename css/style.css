@@ -207,24 +207,6 @@ text-align: center;
 	height: 100%;
 }
 
-@media only screen and (max-width: 1700px) {
-	.galeria-img div {
-		width: 30%;
-	}
-}
-  
-@media only screen and (max-width: 1300px) {
-	.galeria-img div {
-		width: 45%;
-	}
-}
-
-@media only screen and (max-width: 800px) {
-	.galeria-img div {
-		width: 80%;
-	}
-}
-
 /* Disseny i estilatge de les imatges */
 .galeria-img img {
 	border: 1px solid #bbbbbb;
@@ -337,4 +319,105 @@ text-align: center;
 }
 .footer .right img {
 	width: 40px;
+}
+
+/* Media queries */
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 0.9rem; 
+    }
+    
+    nav {
+        justify-content: center;
+        gap: 1.5rem; 
+        padding: 1.2rem;
+    }
+    
+	/* Sobre nosaltres */
+    .first-img {
+		display: flex;
+        flex-direction: column;
+        margin-top: 2.5rem;
+    }
+    
+    .first-img img {
+        width: 100%;
+        height: auto;
+        margin: 0 0 1.5rem 0;
+    }
+    
+    .second-img {
+		flex-direction: row-reverse; 
+    }
+    
+	.second-img img {
+		height: auto;
+		margin-right: 1em;
+		margin-left: 0; 
+	}
+	   
+	.second-img .text-sobrenosaltres {
+		width: 70%; 
+		padding: 0.5rem; 
+	}
+
+	/* Menu */
+	.menu1, .menu2 {
+        grid-template-columns: 5rem 1fr; 
+        gap: 1rem;
+    }
+    
+    #menu1-text, #menu2-text {
+        padding: 12.4em 0.5rem;
+        font-size: 1.3rem;
+    }
+    
+	/* Galeria */
+    .images {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .image-container {
+        width: 100%;
+    }
+    
+    .galeria-img div {
+        width: 47%;
+        height: auto;
+        aspect-ratio: 16/9; 
+    }
+    
+	/* Formulari reserva */
+    .formulari-reserva {
+        grid-template-columns: 1fr 1fr;
+        gap: 3em;
+    }
+    
+
+    .formulari-reserva button {
+        margin: 0;
+        width: 100%;
+        padding: 0.8em;
+    }
+    
+    .button-reservar {
+        bottom: 1.5rem;
+        padding: 0.7rem 1.2rem;
+    }
+    
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+    }
+    
+    .footer .left {
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+    
+    .footer .right {
+        display: none; 
+    }
 }
