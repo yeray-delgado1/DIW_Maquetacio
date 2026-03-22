@@ -18,8 +18,11 @@ p {
 
 /* Estil de la barra de navegació */
 nav {
-	position: sticky;
+	position: fixed;
+	z-index: 1;
+	width: 100%;
 	background-color: black;
+	box-sizing: border-box;
 	display: flex;
 	justify-content: flex-end;
 	gap: 50px;
@@ -30,7 +33,6 @@ nav {
 nav a {
 	color: white;
 	text-decoration: none;
-	margin-left: 20px;
 }
 
 nav a:hover {
@@ -53,8 +55,9 @@ nav a:hover {
 .text {
 	position: absolute;
 	left: 40px;
-	top: 33%;
-	background-color: white;
+	top: 43%;
+	width: 40%;
+	background-color: rgba(255, 255, 255, 0.95);
 	padding: 10px;
 }
 
@@ -77,6 +80,7 @@ nav a:hover {
 .first-img p {
 	text-align: justify;
 }
+
 .text-sobrenosaltres {
 	background-color: white;
 	border: 1px solid black;
@@ -143,10 +147,10 @@ align-items: start;
 
 #menu1-text, #menu2-text {
 margin: auto;
-margin-top: 20px;
+margin-top: 20px;;
 padding: 100% 10px 100% 10px;
 border: 2px solid #ccc; 
-font-size: 25px;
+font-size: 1.5625rem;
 text-align: center; 
 }
 
@@ -178,7 +182,7 @@ text-align: center;
     color: white;
     text-align: center;
     padding: 15px 0;
-    font-size: 16px;
+    font-size: 1rem;
 }
 
 
@@ -189,7 +193,6 @@ text-align: center;
 
 /* Maquetació amb flex */
 .galeria-img {
-	min-height: 600px;
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: center;
@@ -197,8 +200,7 @@ text-align: center;
 }
 
 .galeria-img div {
-	width: 23.5%;
-	height: 300px;
+	width:calc((100% / 4) - 30px);
 	float: left;
 }
 
@@ -273,7 +275,7 @@ text-align: center;
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 4px;
-    font-size: 16px;
+    font-size: 1rem;
 }
 
 .formulari-reserva button {
@@ -315,7 +317,7 @@ text-align: center;
 	gap: 15px;
 }
 .footer .left i {
-	font-size: 18px;
+	font-size: 1.125rem;
 }
 .footer .right img {
 	width: 40px;
