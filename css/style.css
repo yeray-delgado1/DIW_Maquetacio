@@ -322,3 +322,13 @@ text-align: center;
 .footer .right img {
 	width: 40px;
 }
+
+
+/* Media queries */
+@media screen and (max-width: 768px) {
+
+}
+
+@media screen and (max-width: 576px) {
+
+}
